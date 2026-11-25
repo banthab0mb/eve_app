@@ -121083,5 +121083,500 @@
     "id": 98187181,
     "name": "Drekanir",
     "ticker": "LJON"
+  },
+  {
+    "id": 98584374,
+    "name": "Ad hoc Custom Solutions",
+    "ticker": "A-HCS"
+  },
+  {
+    "id": 98770682,
+    "name": "Alenox Industries",
+    "ticker": "ANXID"
+  },
+  {
+    "id": 98572733,
+    "name": "Alaska Outback Survival Crew",
+    "ticker": "A0SC"
+  },
+  {
+    "id": 98848763,
+    "name": "Boreal Night Watch",
+    "ticker": "BNW."
+  },
+  {
+    "id": 98663301,
+    "name": "Southern Cross Empires",
+    "ticker": "SXEMP"
+  },
+  {
+    "id": 98683349,
+    "name": "Southern Cross Logistics",
+    "ticker": "STHCL"
+  },
+  {
+    "id": 98828109,
+    "name": "Quantum Ore Industries",
+    "ticker": "QOREX"
+  },
+  {
+    "id": 98849652,
+    "name": "Pyrotheon Industries",
+    "ticker": "PYROI"
+  },
+  {
+    "id": 98848289,
+    "name": "Jacques Snicket Memorial Foundation",
+    "ticker": "JSMF"
+  },
+  {
+    "id": 98733892,
+    "name": "Heinkel Wolf Industries",
+    "ticker": "HEINK"
+  },
+  {
+    "id": 98849263,
+    "name": "WMP1",
+    "ticker": "WMP1"
+  },
+  {
+    "id": 98849264,
+    "name": "WMP2",
+    "ticker": "WMP2"
+  },
+  {
+    "id": 98849265,
+    "name": "WMP3",
+    "ticker": "WMP3"
+  },
+  {
+    "id": 98849266,
+    "name": "WMP4",
+    "ticker": "WMP4"
+  },
+  {
+    "id": 98849267,
+    "name": "WMP5",
+    "ticker": "WMP5"
+  },
+  {
+    "id": 98849268,
+    "name": "WMP6",
+    "ticker": "WMP6"
+  },
+  {
+    "id": 98849269,
+    "name": "WMP7",
+    "ticker": "WMP7"
+  },
+  {
+    "id": 98849270,
+    "name": "WMP8",
+    "ticker": "WMP8"
+  },
+  {
+    "id": 98849481,
+    "name": "FFFF JUMP GATE",
+    "ticker": "FKJB"
+  },
+  {
+    "id": 98848892,
+    "name": "Las Cinderellas",
+    "ticker": "CNDER"
+  },
+  {
+    "id": 98429749,
+    "name": "DONT STOP THE TAX",
+    "ticker": "TA0AX"
+  },
+  {
+    "id": 98763809,
+    "name": "Ansat's Taxi",
+    "ticker": "ANSAT"
+  },
+  {
+    "id": 98849055,
+    "name": "Squatters Incorporated",
+    "ticker": "SQINT"
+  },
+  {
+    "id": 98657608,
+    "name": "Berbedozers",
+    "ticker": "BRBZ"
+  },
+  {
+    "id": 98843977,
+    "name": "ladywanker Corporation",
+    "ticker": "LDYW"
+  },
+  {
+    "id": 98338529,
+    "name": "Chest Bumpers",
+    "ticker": "CHST"
+  },
+  {
+    "id": 98840356,
+    "name": "Cyberdyne Systems and Skynet Inc.",
+    "ticker": "GPT5"
+  },
+  {
+    "id": 98848800,
+    "name": "Galley-La Company",
+    "ticker": "G-LCO"
+  },
+  {
+    "id": 98846916,
+    "name": "Pedronomous Doom",
+    "ticker": "PEBLO"
+  },
+  {
+    "id": 98729097,
+    "name": "Centauros Espaciales",
+    "ticker": "CEESS"
+  },
+  {
+    "id": 98845874,
+    "name": "Zer0-Damage",
+    "ticker": "Z-D4M"
+  },
+  {
+    "id": 98831558,
+    "name": "Coastbody Player Corporation",
+    "ticker": "CPPPC"
+  },
+  {
+    "id": 98835332,
+    "name": "Raken Ooki Shaishi Corporation",
+    "ticker": "ROSC1"
+  },
+  {
+    "id": 98849556,
+    "name": "EQUITES REGNI ARAGONIAE",
+    "ticker": "ESP R"
+  },
+  {
+    "id": 98534879,
+    "name": "Infinity for Disasters",
+    "ticker": "IDCFL"
+  },
+  {
+    "id": 98811714,
+    "name": "nomad drifter",
+    "ticker": "ND420"
+  },
+  {
+    "id": 98849014,
+    "name": "mini house",
+    "ticker": "MI.HO"
+  },
+  {
+    "id": 98803829,
+    "name": "Digital Interclonal Neurobiology Operations",
+    "ticker": "DINO1"
+  },
+  {
+    "id": 98838872,
+    "name": "Black Star Wardens",
+    "ticker": "BWARS"
+  },
+  {
+    "id": 98849057,
+    "name": "Whisker Holdings Ltd",
+    "ticker": "Z00MI"
+  },
+  {
+    "id": 98617520,
+    "name": "Who needs graphics anyway",
+    "ticker": "WNGA"
+  },
+  {
+    "id": 98849557,
+    "name": "Witchbox",
+    "ticker": "WYTBX"
+  },
+  {
+    "id": 98823889,
+    "name": "Snine Industries",
+    "ticker": "S9E"
+  },
+  {
+    "id": 98597188,
+    "name": "ToRGrimOnline",
+    "ticker": "BOBRD"
+  },
+  {
+    "id": 98842403,
+    "name": "Meow Mafia",
+    "ticker": "EMEOW"
+  },
+  {
+    "id": 98754857,
+    "name": "Deep-Six",
+    "ticker": "DS-88"
+  },
+  {
+    "id": 98825686,
+    "name": "RED Tampons",
+    "ticker": "RTAMP"
+  },
+  {
+    "id": 98849375,
+    "name": "A Caldari Corporation",
+    "ticker": "ACALD"
+  },
+  {
+    "id": 98849510,
+    "name": "A Gallente Corporation",
+    "ticker": "AGALL"
+  },
+  {
+    "id": 98849637,
+    "name": "Red 42",
+    "ticker": "-R42-"
+  },
+  {
+    "id": 735340526,
+    "name": "Vexor Innovations",
+    "ticker": "VEXOR"
+  },
+  {
+    "id": 98776216,
+    "name": "Touf Group",
+    "ticker": "TOUF"
+  },
+  {
+    "id": 98818995,
+    "name": "Bhanas Bunch Going Bananas",
+    "ticker": "BHANA"
+  },
+  {
+    "id": 98849631,
+    "name": "Go6lin Fleet",
+    "ticker": "GO66O"
+  },
+  {
+    "id": 98581548,
+    "name": "raiders support",
+    "ticker": "RAID2"
+  },
+  {
+    "id": 98609014,
+    "name": "Lesser Beings",
+    "ticker": "LBEI"
+  },
+  {
+    "id": 98846767,
+    "name": "BE QUITE- d-.-b im listen music d-.-b",
+    "ticker": "OZXCO"
+  },
+  {
+    "id": 98849527,
+    "name": "Brubonics",
+    "ticker": "MUHDK"
+  },
+  {
+    "id": 98846666,
+    "name": "Parallax Ultima",
+    "ticker": "PARXU"
+  },
+  {
+    "id": 98784798,
+    "name": "Galivanting Gentlemen",
+    "ticker": "GTGM"
+  },
+  {
+    "id": 98844698,
+    "name": "Strongarm Logistics",
+    "ticker": "SALXX"
+  },
+  {
+    "id": 98522338,
+    "name": "The New Eden Pub Company",
+    "ticker": "PUBCO"
+  },
+  {
+    "id": 98836537,
+    "name": "Straw Hat Pirates.",
+    "ticker": "N1KA"
+  },
+  {
+    "id": 98843381,
+    "name": "Hezikia Industrial",
+    "ticker": "HZI77"
+  },
+  {
+    "id": 98849277,
+    "name": "First Jump Collective",
+    "ticker": "FJCC"
+  },
+  {
+    "id": 98849193,
+    "name": "Pendragon Vanguard",
+    "ticker": "FSNB"
+  },
+  {
+    "id": 98849192,
+    "name": "Doki Doki Courier Club",
+    "ticker": "CTBOY"
+  },
+  {
+    "id": 98848284,
+    "name": "Please Hold MyBeer",
+    "ticker": "NKJH"
+  },
+  {
+    "id": 98841937,
+    "name": "Humptydumpty Terminators Fighting Us",
+    "ticker": "HTFU1"
+  },
+  {
+    "id": 98423398,
+    "name": "Shifty Khunts",
+    "ticker": "KHNTS"
+  },
+  {
+    "id": 98849315,
+    "name": "x holding corp",
+    "ticker": "X HO"
+  },
+  {
+    "id": 98849479,
+    "name": "Widder Holding",
+    "ticker": "MAEH"
+  },
+  {
+    "id": 98848987,
+    "name": "Ironclad Extraction Company",
+    "ticker": "ICXCO"
+  },
+  {
+    "id": 98849513,
+    "name": "Holy Roamin Empire Council of Electors",
+    "ticker": "N0BL"
+  },
+  {
+    "id": 98849590,
+    "name": "Crusty Old Seamen",
+    "ticker": "SE4MN"
+  },
+  {
+    "id": 98104333,
+    "name": "No Mercy Inc.",
+    "ticker": "NMFMF"
+  },
+  {
+    "id": 98846321,
+    "name": "Squanch Anywhere LLC",
+    "ticker": "SQ-A"
+  },
+  {
+    "id": 98824415,
+    "name": "Syndicate.",
+    "ticker": "SY.E"
+  },
+  {
+    "id": 98844710,
+    "name": "Horizon ZeroX",
+    "ticker": "HZX."
+  },
+  {
+    "id": 98849642,
+    "name": "Stellar Convergence Administration",
+    "ticker": "STCA"
+  },
+  {
+    "id": 98849662,
+    "name": "UEE Tribunal",
+    "ticker": "UEET"
+  },
+  {
+    "id": 98849665,
+    "name": "United Empire of Earth Navy",
+    "ticker": "UEE N"
+  },
+  {
+    "id": 98849667,
+    "name": "United Empire of Earth Army",
+    "ticker": "UEE A"
+  },
+  {
+    "id": 98849669,
+    "name": "United Empire of Earth Marine",
+    "ticker": "UEE M"
+  },
+  {
+    "id": 98849671,
+    "name": "Radish Space Industries",
+    "ticker": "--RSI"
+  },
+  {
+    "id": 98849672,
+    "name": "United Empire of Earth Advocacy",
+    "ticker": "UEEAC"
+  },
+  {
+    "id": 98849674,
+    "name": "UEE Senate",
+    "ticker": "UEES"
+  },
+  {
+    "id": 98837233,
+    "name": "Blood Stained Raiders",
+    "ticker": "BLDSR"
+  },
+  {
+    "id": 790807648,
+    "name": "Lapsus Nivium In Vacuo",
+    "ticker": "LNIV"
+  },
+  {
+    "id": 98823872,
+    "name": "THE ENLIGHTENED.",
+    "ticker": "T E."
+  },
+  {
+    "id": 98093042,
+    "name": "The Church of Awesome",
+    "ticker": "ASIO."
+  },
+  {
+    "id": 98285203,
+    "name": "Cretus Incendium",
+    "ticker": "CRETU"
+  },
+  {
+    "id": 98849204,
+    "name": "Julio Covert Ops",
+    "ticker": "JC000"
+  },
+  {
+    "id": 98847665,
+    "name": "Beeyond Budgetting",
+    "ticker": "BEEY"
+  },
+  {
+    "id": 98848801,
+    "name": "Abyssal Hive Honey Holdings Inc.",
+    "ticker": "ABHHH"
+  },
+  {
+    "id": 98849039,
+    "name": "Schreckenskammer",
+    "ticker": ".SSK"
+  },
+  {
+    "id": 98849105,
+    "name": "Weaponised ADHD",
+    "ticker": "WADHD"
+  },
+  {
+    "id": 98849308,
+    "name": "Station Sushi's Syno and Sigil Simporium",
+    "ticker": "5NYC0"
+  },
+  {
+    "id": 98847518,
+    "name": "Scrapmetal Solutions",
+    "ticker": "CNC-"
   }
 ]
