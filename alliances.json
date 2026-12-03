@@ -22408,5 +22408,50 @@
     "id": 99015442,
     "name": "THE-ENLIGHTENED",
     "ticker": "THE-E"
+  },
+  {
+    "id": 99015443,
+    "name": "Null-Mass Syndicate",
+    "ticker": "N-MSS"
+  },
+  {
+    "id": 99015444,
+    "name": "Zero Minutes of Action",
+    "ticker": ".ZERO"
+  },
+  {
+    "id": 99015446,
+    "name": "The Long Game",
+    "ticker": "T-L-G"
+  },
+  {
+    "id": 99015448,
+    "name": "mercantile incorporated",
+    "ticker": "MERCA"
+  },
+  {
+    "id": 99015449,
+    "name": "Sojourner Zaibatsu",
+    "ticker": "SOZA"
+  },
+  {
+    "id": 99015450,
+    "name": "Nine pieces of eight",
+    "ticker": "NPO-8"
+  },
+  {
+    "id": 99015451,
+    "name": "Sisters of the Dark Forest",
+    "ticker": "SIS"
+  },
+  {
+    "id": 99015452,
+    "name": "Performance Anxiety",
+    "ticker": "PERF"
+  },
+  {
+    "id": 99015453,
+    "name": "Mice Kitchen Alliance",
+    "ticker": "MICE"
   }
 ]
