@@ -122033,5 +122033,485 @@
     "id": 98849373,
     "name": "Onion and Omelette",
     "ticker": "ONAOM"
+  },
+  {
+    "id": 98850481,
+    "name": "Ministry of Bad Ideas",
+    "ticker": "IMB4D"
+  },
+  {
+    "id": 98843282,
+    "name": "Triglavian Consortium",
+    "ticker": "TR.IG"
+  },
+  {
+    "id": 98653313,
+    "name": "TOCAIA OUTPOST",
+    "ticker": "T-0UT"
+  },
+  {
+    "id": 98849475,
+    "name": "Miners Rest",
+    "ticker": "0MIR0"
+  },
+  {
+    "id": 1724683323,
+    "name": "Whitestone Enterprises",
+    "ticker": "WSEI"
+  },
+  {
+    "id": 98848033,
+    "name": "Hole-Patrol",
+    "ticker": "HPRUS"
+  },
+  {
+    "id": 714925896,
+    "name": "Aberrance",
+    "ticker": "ABER"
+  },
+  {
+    "id": 98850231,
+    "name": "Advanced Hauling And Mining Corporation",
+    "ticker": "G5RN"
+  },
+  {
+    "id": 98850228,
+    "name": "Stars Orbital Holdings",
+    "ticker": "-SBN-"
+  },
+  {
+    "id": 98829346,
+    "name": "NekoUwUCorp",
+    "ticker": "NEKOU"
+  },
+  {
+    "id": 98843874,
+    "name": "FREE WITCHES SPACE BITCHES",
+    "ticker": "FWSB"
+  },
+  {
+    "id": 98849185,
+    "name": "AV-AV",
+    "ticker": "AV-AV"
+  },
+  {
+    "id": 98795158,
+    "name": "Providence Police Department",
+    "ticker": ".PPD."
+  },
+  {
+    "id": 98462903,
+    "name": "Ormand's Asset Management Ltd.",
+    "ticker": "OAML"
+  },
+  {
+    "id": 98768401,
+    "name": "The Struggle Snugglers",
+    "ticker": "SNUG1"
+  },
+  {
+    "id": 98805154,
+    "name": "Corvinus Industries",
+    "ticker": "CRVIN"
+  },
+  {
+    "id": 98843230,
+    "name": "Ingeniator Chapter",
+    "ticker": "INGCH"
+  },
+  {
+    "id": 98850041,
+    "name": "Orange Canary",
+    "ticker": "O-CNR"
+  },
+  {
+    "id": 98838050,
+    "name": "BATTERY FOR YOU",
+    "ticker": "BAT4U"
+  },
+  {
+    "id": 98848262,
+    "name": "cant do it get out",
+    "ticker": "CDIGO"
+  },
+  {
+    "id": 98848074,
+    "name": "Covert Asset Syndicate",
+    "ticker": ".CAS"
+  },
+  {
+    "id": 98845909,
+    "name": "Neverwinter Consortium Of Tards",
+    "ticker": "NVWCT"
+  },
+  {
+    "id": 98594877,
+    "name": "Ihtil and Herkulesxs Funhouse",
+    "ticker": "IAHF"
+  },
+  {
+    "id": 98845032,
+    "name": "notaholder",
+    "ticker": "SNION"
+  },
+  {
+    "id": 98830206,
+    "name": "Titanium State Logistics",
+    "ticker": "STTL"
+  },
+  {
+    "id": 1797000133,
+    "name": "NA Eve Branch",
+    "ticker": "NAEB"
+  },
+  {
+    "id": 98776221,
+    "name": "Followers of The Mighty Towel",
+    "ticker": "FOTMT"
+  },
+  {
+    "id": 98826639,
+    "name": "The Dirty Armada",
+    "ticker": "-ROH-"
+  },
+  {
+    "id": 98850429,
+    "name": "Soeurs Sans Retour",
+    "ticker": "MAR1E"
+  },
+  {
+    "id": 98021078,
+    "name": "Trade Independents Guild",
+    "ticker": "TIGD"
+  },
+  {
+    "id": 98675032,
+    "name": "Mobius X",
+    "ticker": "MO X"
+  },
+  {
+    "id": 98823336,
+    "name": "Local Development and Processing",
+    "ticker": ".LDAP"
+  },
+  {
+    "id": 98846699,
+    "name": "Black Hole Holdings and Logistics",
+    "ticker": "BHHL"
+  },
+  {
+    "id": 98849322,
+    "name": "GoFundYourself Corp",
+    "ticker": "XGFYX"
+  },
+  {
+    "id": 98850545,
+    "name": "Financially Motivated Violence",
+    "ticker": "FIMV"
+  },
+  {
+    "id": 98658954,
+    "name": "Red Baron Squirrel Holdings",
+    "ticker": "RBSH."
+  },
+  {
+    "id": 98850342,
+    "name": "Geringverdiener GmbH",
+    "ticker": "L0RD0"
+  },
+  {
+    "id": 98846364,
+    "name": "Gray Knights Corp",
+    "ticker": "GKNC"
+  },
+  {
+    "id": 98850336,
+    "name": "Raging Twink Mafia",
+    "ticker": "TWLNK"
+  },
+  {
+    "id": 98724124,
+    "name": "The Dark Soules of EVE",
+    "ticker": "EDS-C"
+  },
+  {
+    "id": 98848760,
+    "name": "Very High Temperature Rolling",
+    "ticker": "VHTR"
+  },
+  {
+    "id": 98530375,
+    "name": "Ibaka industries inc.",
+    "ticker": "IBAKA"
+  },
+  {
+    "id": 98842323,
+    "name": "P R O M E D O",
+    "ticker": "PRMDS"
+  },
+  {
+    "id": 98845565,
+    "name": "Merciless Kittens",
+    "ticker": "HISSY"
+  },
+  {
+    "id": 98063531,
+    "name": "Darkran Logistics",
+    "ticker": "D-LOG"
+  },
+  {
+    "id": 98845978,
+    "name": "Imrahil Corporation of Industry",
+    "ticker": "QIMR"
+  },
+  {
+    "id": 98730794,
+    "name": "Red Celtic Minning Corps",
+    "ticker": "VFTW"
+  },
+  {
+    "id": 98850352,
+    "name": "CEC Mining Corporation",
+    "ticker": "CEC-M"
+  },
+  {
+    "id": 1337936648,
+    "name": "Soldiers of Vindication",
+    "ticker": "S.O.V"
+  },
+  {
+    "id": 98850207,
+    "name": "NEKONEKO's Cattery",
+    "ticker": "ZULIM"
+  },
+  {
+    "id": 98747243,
+    "name": "Omega Pilots",
+    "ticker": "SCAP2"
+  },
+  {
+    "id": 98849574,
+    "name": "Fish n Ships",
+    "ticker": "EEELS"
+  },
+  {
+    "id": 98850565,
+    "name": "Wreckage And Refinery",
+    "ticker": "WARO"
+  },
+  {
+    "id": 98795401,
+    "name": "radiotehnika.",
+    "ticker": "-RRRT"
+  },
+  {
+    "id": 98850363,
+    "name": "Tech Vault",
+    "ticker": "TBLDV"
+  },
+  {
+    "id": 98294905,
+    "name": "Avant Garde Industries",
+    "ticker": "AGM-I"
+  },
+  {
+    "id": 98850607,
+    "name": "1st Expeditionary Corps of VD",
+    "ticker": "1ECVD"
+  },
+  {
+    "id": 98849904,
+    "name": "The Ore Miners Union",
+    "ticker": "TOMU"
+  },
+  {
+    "id": 98511515,
+    "name": "Eurotrash",
+    "ticker": "EUTZ"
+  },
+  {
+    "id": 98542797,
+    "name": "YEE-HAW Monster Trucks",
+    "ticker": "TRUKT"
+  },
+  {
+    "id": 98637530,
+    "name": "tokyo.DRIFT",
+    "ticker": "DIKKU"
+  },
+  {
+    "id": 98709844,
+    "name": "Juiced Up Nuclear Bong Rip Gorillaz from Baltimore",
+    "ticker": "TB0MB"
+  },
+  {
+    "id": 98545105,
+    "name": "Free Industrialist Liberation Front",
+    "ticker": "FILF"
+  },
+  {
+    "id": 98243812,
+    "name": "Minas-Morgul",
+    "ticker": "MI-MO"
+  },
+  {
+    "id": 98777072,
+    "name": "Police space control room",
+    "ticker": "ENPOL"
+  },
+  {
+    "id": 98827130,
+    "name": "OreBound Mining and Industrie",
+    "ticker": "OBND"
+  },
+  {
+    "id": 98850196,
+    "name": "The Rorqual Department",
+    "ticker": "RDEP"
+  },
+  {
+    "id": 98846359,
+    "name": "The Boring Industry Company",
+    "ticker": "RELET"
+  },
+  {
+    "id": 98849358,
+    "name": "Voss Industries Incorperated",
+    "ticker": "VVII"
+  },
+  {
+    "id": 98850383,
+    "name": "Sojourner Expeditions Group",
+    "ticker": ".SEG."
+  },
+  {
+    "id": 98850494,
+    "name": "Sojourner Logistics Ltd",
+    "ticker": ".SLL."
+  },
+  {
+    "id": 98811330,
+    "name": "Stellar Nexus",
+    "ticker": "STLNX"
+  },
+  {
+    "id": 98271635,
+    "name": "BlackOps Talons",
+    "ticker": "BT.O"
+  },
+  {
+    "id": 98849540,
+    "name": "PVE xo 1838",
+    "ticker": "PVEXO"
+  },
+  {
+    "id": 98850423,
+    "name": "Sternenflotten Akademie",
+    "ticker": "ST.FL"
+  },
+  {
+    "id": 98850432,
+    "name": "Sternen Flotte Kommando",
+    "ticker": "ST.FK"
+  },
+  {
+    "id": 1986638253,
+    "name": "The Invincible Clayman",
+    "ticker": "INCL"
+  },
+  {
+    "id": 2076750666,
+    "name": "Sothis Initiative",
+    "ticker": "SOTHI"
+  },
+  {
+    "id": 98850489,
+    "name": "Gangstars Syndicate Holdings",
+    "ticker": "G-SYH"
+  },
+  {
+    "id": 98850492,
+    "name": "128GB RAM Multiboxer",
+    "ticker": "128GB"
+  },
+  {
+    "id": 98850495,
+    "name": "AK47Biu biu",
+    "ticker": "AAKK"
+  },
+  {
+    "id": 98850499,
+    "name": "AK74Biu biu",
+    "ticker": "AAKKK"
+  },
+  {
+    "id": 98850629,
+    "name": "SO GOOD GOOD",
+    "ticker": "AVBTT"
+  },
+  {
+    "id": 98772225,
+    "name": "Isekai Delivery Service",
+    "ticker": "127.0"
+  },
+  {
+    "id": 98824644,
+    "name": "Nameless Terror",
+    "ticker": "BLOB-"
+  },
+  {
+    "id": 98850360,
+    "name": "NEXORA INTERSTELLAR",
+    "ticker": "NEXXI"
+  },
+  {
+    "id": 98850556,
+    "name": "Auxilia Command",
+    "ticker": "AUXC"
+  },
+  {
+    "id": 98815473,
+    "name": "dismantling and salvage corporation",
+    "ticker": "DISMA"
+  },
+  {
+    "id": 98810720,
+    "name": "Avitta Millitary Group",
+    "ticker": "AMGP-"
+  },
+  {
+    "id": 98847917,
+    "name": "Can I Bring My Dread.",
+    "ticker": "IT.UP"
+  },
+  {
+    "id": 98850679,
+    "name": "Cold Horizon main support",
+    "ticker": "CHLMS"
+  },
+  {
+    "id": 98850466,
+    "name": "ArmyAnt",
+    "ticker": "TNAY"
+  },
+  {
+    "id": 98745078,
+    "name": "Baba Holding",
+    "ticker": "BA-HO"
+  },
+  {
+    "id": 98850206,
+    "name": "Silverfur Holdings",
+    "ticker": "BEIS"
+  },
+  {
+    "id": 98850395,
+    "name": "Moa Mining and Salvage",
+    "ticker": "MMXS"
+  },
+  {
+    "id": 98600567,
+    "name": "NII Stali i splavov",
+    "ticker": "NIISI"
   }
 ]

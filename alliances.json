@@ -22453,5 +22453,80 @@
     "id": 99015453,
     "name": "Mice Kitchen Alliance",
     "ticker": "MICE"
+  },
+  {
+    "id": 99015454,
+    "name": "Celestial Unicorns",
+    "ticker": "CLSTL"
+  },
+  {
+    "id": 99015455,
+    "name": "Interstellar Black Operations",
+    "ticker": "IBO"
+  },
+  {
+    "id": 99015456,
+    "name": "Sternen Flotte",
+    "ticker": "S.T.F"
+  },
+  {
+    "id": 99015457,
+    "name": "Iron Orbit",
+    "ticker": "IRO"
+  },
+  {
+    "id": 99015458,
+    "name": "Gangstars.",
+    "ticker": "GSTRS"
+  },
+  {
+    "id": 99015459,
+    "name": "256GB RAM Multiboxer",
+    "ticker": "256GB"
+  },
+  {
+    "id": 99015460,
+    "name": "Hogwarts of EVE.",
+    "ticker": "HOGS"
+  },
+  {
+    "id": 99015461,
+    "name": "Non Player Characters",
+    "ticker": "NPC"
+  },
+  {
+    "id": 99015462,
+    "name": "Auxilia Federation",
+    "ticker": "AUXF"
+  },
+  {
+    "id": 99015463,
+    "name": "dismantling and salvage corporation alliance",
+    "ticker": "DISMA"
+  },
+  {
+    "id": 99015464,
+    "name": "Void's Edge",
+    "ticker": "VEDGE"
+  },
+  {
+    "id": 99015465,
+    "name": "AMG Merc company",
+    "ticker": "AMGMC"
+  },
+  {
+    "id": 99015466,
+    "name": "MercyKills",
+    "ticker": "EV1CT"
+  },
+  {
+    "id": 99015467,
+    "name": "Cold Horizon support",
+    "ticker": "CH-S"
+  },
+  {
+    "id": 99015468,
+    "name": "Vanaheim Interstellar Consortium",
+    "ticker": "VSTAR"
   }
 ]
