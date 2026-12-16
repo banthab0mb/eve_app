@@ -22528,5 +22528,55 @@
     "id": 99015468,
     "name": "Vanaheim Interstellar Consortium",
     "ticker": "VSTAR"
+  },
+  {
+    "id": 99015469,
+    "name": "VesperMeridian",
+    "ticker": "VM"
+  },
+  {
+    "id": 99015470,
+    "name": "Brothers of Violence",
+    "ticker": "BOV"
+  },
+  {
+    "id": 99015471,
+    "name": "Phoenix Feuer LTD. Alliance",
+    "ticker": "PXF"
+  },
+  {
+    "id": 99015472,
+    "name": "ISASTEN",
+    "ticker": "ISA"
+  },
+  {
+    "id": 99015473,
+    "name": "Bob Wills It.",
+    "ticker": ".BWI."
+  },
+  {
+    "id": 99015474,
+    "name": "ANIMA ASTRA",
+    "ticker": "OSTRA"
+  },
+  {
+    "id": 99015475,
+    "name": "B.E.N.O.M",
+    "ticker": "BENOM"
+  },
+  {
+    "id": 99015476,
+    "name": "Stellarum Bastion",
+    "ticker": "BSTR"
+  },
+  {
+    "id": 99015477,
+    "name": "Where is enemy",
+    "ticker": "PKO"
+  },
+  {
+    "id": 99015478,
+    "name": "Wolf Pack Union Alliance",
+    "ticker": "WOLF"
   }
 ]

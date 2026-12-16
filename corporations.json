@@ -122513,5 +122513,405 @@
     "id": 98600567,
     "name": "NII Stali i splavov",
     "ticker": "NIISI"
+  },
+  {
+    "id": 98296037,
+    "name": "Garuda Union",
+    "ticker": "-G-UN"
+  },
+  {
+    "id": 98821214,
+    "name": "fructus graves",
+    "ticker": "F GR"
+  },
+  {
+    "id": 98834307,
+    "name": "CopyPasters",
+    "ticker": "CPYP"
+  },
+  {
+    "id": 98556712,
+    "name": "EvE Disease Control",
+    "ticker": "E DC"
+  },
+  {
+    "id": 98850075,
+    "name": "Dusk Warship",
+    "ticker": "DDGB"
+  },
+  {
+    "id": 98846593,
+    "name": "Atlas Interplanetary Consolidations LLC",
+    "ticker": "AICL"
+  },
+  {
+    "id": 98689157,
+    "name": "Vessel Point Rear",
+    "ticker": "VSPRE"
+  },
+  {
+    "id": 891045846,
+    "name": "Miners of the storm",
+    "ticker": "MITS"
+  },
+  {
+    "id": 98021657,
+    "name": "Craftybitches INC",
+    "ticker": "ROLO"
+  },
+  {
+    "id": 98562583,
+    "name": "Sexually Diorganized Commonwealth.",
+    "ticker": "S3XC0"
+  },
+  {
+    "id": 98850898,
+    "name": "Last Ones Left",
+    "ticker": "LOL.."
+  },
+  {
+    "id": 98530454,
+    "name": "Redux.",
+    "ticker": "DUX."
+  },
+  {
+    "id": 98849068,
+    "name": "Ronnie Interstellar Freight and Transport",
+    "ticker": "RIFTT"
+  },
+  {
+    "id": 98849439,
+    "name": "Autopilot Apologists",
+    "ticker": "AP.AP"
+  },
+  {
+    "id": 98849567,
+    "name": "Single Pitch",
+    "ticker": "E4 6A"
+  },
+  {
+    "id": 98850913,
+    "name": "Deadsion",
+    "ticker": "MNMTA"
+  },
+  {
+    "id": 98517632,
+    "name": "Give us back the bacon",
+    "ticker": "GUBTB"
+  },
+  {
+    "id": 98324451,
+    "name": "Aquincum.",
+    "ticker": "-AQA-"
+  },
+  {
+    "id": 98850925,
+    "name": "Idiots with Spaceships",
+    "ticker": "IBDUM"
+  },
+  {
+    "id": 98776776,
+    "name": "Formicarium Hive",
+    "ticker": "FHIVE"
+  },
+  {
+    "id": 98454021,
+    "name": "Pay taxes and sleep well",
+    "ticker": "PAY T"
+  },
+  {
+    "id": 98835164,
+    "name": "The CON 'A' CORD",
+    "ticker": "T-CAC"
+  },
+  {
+    "id": 98850668,
+    "name": "Free Rangers of the Republic",
+    "ticker": "FRNGR"
+  },
+  {
+    "id": 98752214,
+    "name": "Blahajideen Freedom Fighters",
+    "ticker": "SHORK"
+  },
+  {
+    "id": 98845830,
+    "name": "Sea otter paradise",
+    "ticker": "0TTY"
+  },
+  {
+    "id": 98738045,
+    "name": "Q-Pids",
+    "ticker": "QPID"
+  },
+  {
+    "id": 98848320,
+    "name": "Andromeda Strain",
+    "ticker": "BNEG"
+  },
+  {
+    "id": 98850916,
+    "name": "Double Dutch Delight",
+    "ticker": "DD.D."
+  },
+  {
+    "id": 98850973,
+    "name": "Euphoria. Academy",
+    "ticker": "E0.AC"
+  },
+  {
+    "id": 98809824,
+    "name": "EVEMININGALTS",
+    "ticker": "EVALT"
+  },
+  {
+    "id": 98849310,
+    "name": "The Great Khanate",
+    "ticker": "1KHAN"
+  },
+  {
+    "id": 98045460,
+    "name": "unfair pleasure",
+    "ticker": "UNFAI"
+  },
+  {
+    "id": 98850613,
+    "name": "Heal Bus Force 0ne",
+    "ticker": "0NE 1"
+  },
+  {
+    "id": 98802363,
+    "name": "Eclipsing Dawn",
+    "ticker": "ECPDN"
+  },
+  {
+    "id": 98850810,
+    "name": "SO.GOOD",
+    "ticker": "SSDDQ"
+  },
+  {
+    "id": 98850817,
+    "name": "MK14EBR",
+    "ticker": "MK14"
+  },
+  {
+    "id": 98850818,
+    "name": "tigerCat.",
+    "ticker": "TCAT3"
+  },
+  {
+    "id": 98851034,
+    "name": "Intergalactic Union of Spacefarers",
+    "ticker": "IU.S"
+  },
+  {
+    "id": 98720635,
+    "name": "HOWILOSE",
+    "ticker": "CPM3B"
+  },
+  {
+    "id": 98850821,
+    "name": "Advanced Traffic Management Initiative",
+    "ticker": "TRFIC"
+  },
+  {
+    "id": 98833617,
+    "name": "Sylveon Societal Welfare Fund",
+    "ticker": "SYVEE"
+  },
+  {
+    "id": 98850801,
+    "name": "McDuck Capital",
+    "ticker": "MDCAP"
+  },
+  {
+    "id": 98850822,
+    "name": "LAI CAI LAI CAI",
+    "ticker": "WEIZH"
+  },
+  {
+    "id": 98850948,
+    "name": "J Space Sci-Tech Research Assoc.",
+    "ticker": "JSTRA"
+  },
+  {
+    "id": 98850557,
+    "name": "13-Bravo Group",
+    "ticker": "13BG"
+  },
+  {
+    "id": 98850829,
+    "name": "Skill Issue Fleet",
+    "ticker": "SKLFI"
+  },
+  {
+    "id": 98706869,
+    "name": "Corporation of Cooperation",
+    "ticker": "C0-C0"
+  },
+  {
+    "id": 98782114,
+    "name": "Shadow Realms",
+    "ticker": "SH-R"
+  },
+  {
+    "id": 98052537,
+    "name": "Small Time OPS",
+    "ticker": "SMOPS"
+  },
+  {
+    "id": 98253350,
+    "name": "Defiant Immortals",
+    "ticker": "DF1NT"
+  },
+  {
+    "id": 98809185,
+    "name": "Hostis Omnium",
+    "ticker": "ENIMY"
+  },
+  {
+    "id": 98850855,
+    "name": "MineChina",
+    "ticker": "M1NEC"
+  },
+  {
+    "id": 98790648,
+    "name": "34th Banana Republic of Amash-Akura",
+    "ticker": "BANAA"
+  },
+  {
+    "id": 98840975,
+    "name": "Aemeath Collective",
+    "ticker": "AEMEA"
+  },
+  {
+    "id": 98850825,
+    "name": "Delos Eye",
+    "ticker": "DEEYE"
+  },
+  {
+    "id": 1004987793,
+    "name": "U.G.M.O",
+    "ticker": "UGMO"
+  },
+  {
+    "id": 98805566,
+    "name": "Coalition of the Galactically Stupid",
+    "ticker": "LEWZR"
+  },
+  {
+    "id": 225902128,
+    "name": "DreddNaut",
+    "ticker": "DREDD"
+  },
+  {
+    "id": 98850640,
+    "name": "PPPPPPPPPPPPPVP",
+    "ticker": "P.VP"
+  },
+  {
+    "id": 98813808,
+    "name": "Eldritch Jesters Co.",
+    "ticker": "EDJES"
+  },
+  {
+    "id": 98831337,
+    "name": "Whimsical Wallabies",
+    "ticker": "WMWB"
+  },
+  {
+    "id": 98850758,
+    "name": "Abyssal Foundry Group",
+    "ticker": "ABFGP"
+  },
+  {
+    "id": 98849907,
+    "name": "Black Channel Operations",
+    "ticker": "BC-07"
+  },
+  {
+    "id": 1659958844,
+    "name": "Elite Crackshots Corp",
+    "ticker": "ECSC"
+  },
+  {
+    "id": 98217180,
+    "name": "Phoenix Feuer LTD.",
+    "ticker": "W-W-L"
+  },
+  {
+    "id": 98798229,
+    "name": "HI-SEC INDI CORP",
+    "ticker": "HI5EC"
+  },
+  {
+    "id": 98829192,
+    "name": "BlackBeard Mining",
+    "ticker": "BLBEM"
+  },
+  {
+    "id": 98850911,
+    "name": "HELLS BELZ",
+    "ticker": "HB111"
+  },
+  {
+    "id": 98850953,
+    "name": "AIM-9 Mining",
+    "ticker": "AIM9M"
+  },
+  {
+    "id": 98474063,
+    "name": "Skeleton Party",
+    "ticker": "W.T.O"
+  },
+  {
+    "id": 98711862,
+    "name": "Federal College",
+    "ticker": "X.FCC"
+  },
+  {
+    "id": 98829106,
+    "name": "StarSpirit Corporation",
+    "ticker": "C.WTO"
+  },
+  {
+    "id": 98784900,
+    "name": "BASCAPE Inc",
+    "ticker": "BASCA"
+  },
+  {
+    "id": 98841866,
+    "name": "Landowner of Black Moons Company",
+    "ticker": "-LBMC"
+  },
+  {
+    "id": 98849745,
+    "name": "26years old man playing a dead game after 996 work",
+    "ticker": "9-9-6"
+  },
+  {
+    "id": 98615831,
+    "name": "Wolf Pack Union",
+    "ticker": "WOPUA"
+  },
+  {
+    "id": 98850621,
+    "name": "Always Distracted - Heavily Deranged",
+    "ticker": "ADHD-"
+  },
+  {
+    "id": 98850677,
+    "name": "Cuervos Imperiales Holding",
+    "ticker": "CRVOH"
+  },
+  {
+    "id": 98851017,
+    "name": "WetDreamBandit's Creamatorium",
+    "ticker": "WDBC"
+  },
+  {
+    "id": 98537083,
+    "name": "SteamWorks",
+    "ticker": "ST3AM"
   }
 ]
